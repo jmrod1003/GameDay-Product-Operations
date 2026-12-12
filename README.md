@@ -83,6 +83,21 @@ Of 56 attempts that missed the target, 22 had a recorded support contact (39.29%
 
 Web had more misses with support contacts than Connected TV (11 versus 7), yet Connected TV had a higher miss rate (25% versus 10%). Review playback data alongside support contacts to decide where to investigate. The contact flag records whether support was contacted for an attempt. It does not count individual tickets or unique fans.
 
+## Connected TV investigation and recommendations
+
+| Entry point | Attempts | Timeouts | Playback errors | Timeout rate |
+| --- | ---: | ---: | ---: | ---: |
+| Home | 27 | 6 | 2 | 22.22% |
+| Search | 29 | 6 | 1 | 20.69% |
+| Schedule | 24 | 4 | 1 | 16.67% |
+| **Total** | **80** | **16** | **4** | **20.00%** |
+
+**Test Search and Home in the same round.** Search had the most traffic and tied Home for the most timeouts, so start there and repeat the test on Home, which had the highest observed timeout rate. The gap was only 1.53 percentage points. Changing one outcome in either group would move its rate by more than three points.
+
+Repeat the test on Schedule under the same conditions. Timeouts occurred on all three paths, so inspect the playback steps they share. The observations do not establish a common cause.
+
+**Measure the result.** Compare timeouts divided by all Connected TV attempts against the 20% baseline (16/80), both overall and by entry point. Use comparable traffic and device conditions before and after a change. Track the share of attempts starting within 10 seconds (75% baseline) and playback errors (5% baseline) to check whether fans actually see faster starts. No fix has been tested in this simulation.
+
 ## Reproduce the analysis in SQLite
 
 1. Download the [simulated CSV](01-data/Practice_Stream_Starts.csv).
@@ -101,10 +116,7 @@ Web had more misses with support contacts than Connected TV (11 versus 7), yet C
 | [07 · Platform and entry point](02-sql-analysis/07_Platform_Entry_Point_Analysis.sql) | Compare miss rates and counts across all nine combinations. |
 | [08 · Error distribution](02-sql-analysis/08_Error_Distribution.sql) | Calculate each platform and error combination’s share of all 56 misses. |
 | [09 · Customer support behavior](02-sql-analysis/09_Customer_Support_Behavior.sql) | Compare contact rates among missed starts by platform. |
-
-## Next question
-
-Which Connected TV entry point should the team test first for timeouts? Compare timeout counts and rates across all attempts on each path.
+| [10 · Connected TV investigation](02-sql-analysis/10_Connected_TV_Investigation.sql) | Compare timeout rates using all attempts on each TV path. |
 
 ## Project notes
 
