@@ -31,6 +31,16 @@ Of 480 simulated attempts, 424 (88.33%) started within 10 seconds. The remaining
 
 At Web’s 10% miss rate, 80 Connected TV attempts would yield 8 misses instead of 20. This comparison illustrates the gap. It does not predict the impact of a fix.
 
+## Entry point performance
+
+| Entry point | Attempts | Within 10 seconds | Misses | Miss rate |
+| --- | ---: | ---: | ---: | ---: |
+| Schedule | 155 | 135 | 20 | 12.90% |
+| Home | 159 | 140 | 19 | 11.95% |
+| Search | 166 | 149 | 17 | 10.24% |
+
+Schedule had the highest miss rate, but only three more misses than Search. The spread across entry points was 2.66 percentage points, compared with 17.50 points across platforms. Keep all three entry points in the investigation and compare them within each platform, starting with Connected TV. Averages across devices can hide a problem specific to one combination.
+
 ## Reproduce the analysis in SQLite
 
 1. Download the [simulated CSV](01-data/Practice_Stream_Starts.csv).
@@ -45,6 +55,7 @@ At Web’s 10% miss rate, 80 Connected TV attempts would yield 8 misses instead 
 | [03 · Platform traffic](02-sql-analysis/03_Platform_Traffic.sql) | Reproduce the traffic table above. |
 | [04 · Overall streaming performance](02-sql-analysis/04_Overall_Streaming_Performance.sql) | Count attempts by 10-second outcome and calculate each share. |
 | [05 · Platform performance](02-sql-analysis/05_Platform_Performance.sql) | Compare miss counts and rates within each platform. |
+| [06 · Entry point performance](02-sql-analysis/06_Entry_Point_Performance.sql) | Compare Schedule, Home and Search across all platforms. |
 
 ## Next question
 
