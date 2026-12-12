@@ -15,6 +15,10 @@ This independent portfolio project uses **480 simulated stream attempts**. Each 
 
 Web accounts for half of all attempts and has three times the volume of Connected TV. At the same miss rate, Web would therefore generate three times as many misses. To decide where to investigate, compare both the number of misses and the percentage of attempts that miss the target on each platform.
 
+## Overall streaming performance
+
+Of 480 simulated attempts, 424 (88.33%) started within 10 seconds. The remaining 56 (11.67%) missed that target. A missed target can include a delayed start. The dataset does not show whether playback eventually began.
+
 ## Reproduce the analysis in SQLite
 
 1. Download the [simulated CSV](01-data/Practice_Stream_Starts.csv).
@@ -27,10 +31,11 @@ Web accounts for half of all attempts and has three times the volume of Connecte
 | [01 · Data validation](02-sql-analysis/01_Data_Validation.sql) | Count 480 attempts. |
 | [02 · Data exploration](02-sql-analysis/02_Data_Exploration.sql) | Inspect five rows and list platforms, entry points and error categories. |
 | [03 · Platform traffic](02-sql-analysis/03_Platform_Traffic.sql) | Reproduce the traffic table above. |
+| [04 · Overall streaming performance](02-sql-analysis/04_Overall_Streaming_Performance.sql) | Count attempts by 10-second outcome and calculate each share. |
 
 ## Next question
 
-What share of attempts start within 10 seconds? This is a practice target. A value of `No` means the attempt missed that window. The data does not tell us whether playback eventually began.
+Which platform accounts for the most misses, and which has the highest miss rate relative to its own traffic? Compare each rate with the 11.67% baseline.
 
 ## Project notes
 
