@@ -19,6 +19,18 @@ Web accounts for half of all attempts and has three times the volume of Connecte
 
 Of 480 simulated attempts, 424 (88.33%) started within 10 seconds. The remaining 56 (11.67%) missed that target. A missed target can include a delayed start. The dataset does not show whether playback eventually began.
 
+## Where to investigate first
+
+| Platform | Attempts | Within 10 seconds | Misses | Miss rate |
+| --- | ---: | ---: | ---: | ---: |
+| Connected TV | 80 | 60 | 20 | 25.00% |
+| Web | 240 | 216 | 24 | 10.00% |
+| Mobile | 160 | 148 | 12 | 7.50% |
+
+**Investigate Connected TV first.** One in four attempts missed the target, 2.5 times the Web rate. Connected TV accounted for 16.67% of attempts but 35.71% of misses. Web had the most misses (24), so it also warrants attention.
+
+At Web’s 10% miss rate, 80 Connected TV attempts would yield 8 misses instead of 20. This comparison illustrates the gap. It does not predict the impact of a fix.
+
 ## Reproduce the analysis in SQLite
 
 1. Download the [simulated CSV](01-data/Practice_Stream_Starts.csv).
@@ -32,10 +44,11 @@ Of 480 simulated attempts, 424 (88.33%) started within 10 seconds. The remaining
 | [02 · Data exploration](02-sql-analysis/02_Data_Exploration.sql) | Inspect five rows and list platforms, entry points and error categories. |
 | [03 · Platform traffic](02-sql-analysis/03_Platform_Traffic.sql) | Reproduce the traffic table above. |
 | [04 · Overall streaming performance](02-sql-analysis/04_Overall_Streaming_Performance.sql) | Count attempts by 10-second outcome and calculate each share. |
+| [05 · Platform performance](02-sql-analysis/05_Platform_Performance.sql) | Compare miss counts and rates within each platform. |
 
 ## Next question
 
-Which platform accounts for the most misses, and which has the highest miss rate relative to its own traffic? Compare each rate with the 11.67% baseline.
+Are Connected TV misses concentrated in Home, Search or Schedule? Compare the number of attempts and miss rate for each entry point.
 
 ## Project notes
 
