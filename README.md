@@ -41,6 +41,20 @@ At Web’s 10% miss rate, 80 Connected TV attempts would yield 8 misses instead 
 
 Schedule had the highest miss rate, but only three more misses than Search. The spread across entry points was 2.66 percentage points, compared with 17.50 points across platforms. Keep all three entry points in the investigation and compare them within each platform, starting with Connected TV. Averages across devices can hide a problem specific to one combination.
 
+## Miss rates by platform and entry point
+
+Each cell shows the percentage of attempts missing the 10-second target, followed by misses divided by attempts.
+
+| Platform | Home | Search | Schedule |
+| --- | ---: | ---: | ---: |
+| Connected TV | 29.63% (8/27) | 24.14% (7/29) | 20.83% (5/24) |
+| Web | 6.58% (5/76) | 8.33% (7/84) | 15.00% (12/80) |
+| Mobile | 10.71% (6/56) | 5.66% (3/53) | 5.88% (3/51) |
+
+**Start with Connected TV Home and test all three TV paths.** Even the lowest TV rate (Schedule, 20.83%) exceeded the highest rate on other platforms (Web Schedule, 15.00%). With only 27 attempts on TV Home, changing one outcome moves its rate by 3.70 percentage points. Check for shared playback issues before attributing the problem to Home.
+
+Web Schedule had the most misses (12). Mobile Search had the lowest rate (5.66%), with the same three misses as Mobile Schedule across two more attempts.
+
 ## Reproduce the analysis in SQLite
 
 1. Download the [simulated CSV](01-data/Practice_Stream_Starts.csv).
@@ -56,10 +70,11 @@ Schedule had the highest miss rate, but only three more misses than Search. The 
 | [04 · Overall streaming performance](02-sql-analysis/04_Overall_Streaming_Performance.sql) | Count attempts by 10-second outcome and calculate each share. |
 | [05 · Platform performance](02-sql-analysis/05_Platform_Performance.sql) | Compare miss counts and rates within each platform. |
 | [06 · Entry point performance](02-sql-analysis/06_Entry_Point_Performance.sql) | Compare Schedule, Home and Search across all platforms. |
+| [07 · Platform and entry point](02-sql-analysis/07_Platform_Entry_Point_Analysis.sql) | Compare miss rates and counts across all nine combinations. |
 
 ## Next question
 
-Are Connected TV misses concentrated in Home, Search or Schedule? Compare the number of attempts and miss rate for each entry point.
+Which errors appear on missed starts, and do the three Connected TV paths share the same error pattern?
 
 ## Project notes
 
