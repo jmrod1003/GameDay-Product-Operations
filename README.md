@@ -70,6 +70,19 @@ Connected TV timeouts and Web playback errors each accounted for 16 of 56 misses
 
 Start by testing timeouts across all three Connected TV entry points, then try to reproduce Web playback errors. The error labels alone cannot establish why playback missed the target or which entry point had the most timeouts.
 
+## What support records miss
+
+Of 56 attempts that missed the target, 22 had a recorded support contact (39.29%). The other 34 (60.71%) would be invisible in a review based only on support contacts.
+
+| Platform | Misses | With contact | Without contact | Share without contact |
+| --- | ---: | ---: | ---: | ---: |
+| Mobile | 12 | 4 | 8 | 66.67% |
+| Connected TV | 20 | 7 | 13 | 65.00% |
+| Web | 24 | 11 | 13 | 54.17% |
+| **Total** | **56** | **22** | **34** | **60.71%** |
+
+Web had more misses with support contacts than Connected TV (11 versus 7), yet Connected TV had a higher miss rate (25% versus 10%). Review playback data alongside support contacts to decide where to investigate. The contact flag records whether support was contacted for an attempt. It does not count individual tickets or unique fans.
+
 ## Reproduce the analysis in SQLite
 
 1. Download the [simulated CSV](01-data/Practice_Stream_Starts.csv).
@@ -87,10 +100,11 @@ Start by testing timeouts across all three Connected TV entry points, then try t
 | [06 · Entry point performance](02-sql-analysis/06_Entry_Point_Performance.sql) | Compare Schedule, Home and Search across all platforms. |
 | [07 · Platform and entry point](02-sql-analysis/07_Platform_Entry_Point_Analysis.sql) | Compare miss rates and counts across all nine combinations. |
 | [08 · Error distribution](02-sql-analysis/08_Error_Distribution.sql) | Calculate each platform and error combination’s share of all 56 misses. |
+| [09 · Customer support behavior](02-sql-analysis/09_Customer_Support_Behavior.sql) | Compare contact rates among missed starts by platform. |
 
 ## Next question
 
-How often did an attempt that missed the 10-second target lead to a recorded support contact?
+Which Connected TV entry point should the team test first for timeouts? Compare timeout counts and rates across all attempts on each path.
 
 ## Project notes
 
