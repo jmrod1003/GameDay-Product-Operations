@@ -34,4 +34,4 @@ What share of attempts start within 10 seconds? This is a practice target. A val
 
 ## Project notes
 
-Jason Rodriguez ran the queries in DB Browser for SQLite with AI-assisted guidance. The validation and exploration scripts were reconstructed from the guided session and checked against the data. The traffic script comes from the saved SQL file.
+Jason Rodriguez ran the queries in DB Browser for SQLite. The validation and exploration scripts were reconstructed from the original session and verified against the dataset. The platform traffic script is the original saved query.
