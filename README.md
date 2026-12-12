@@ -55,6 +55,21 @@ Each cell shows the percentage of attempts missing the 10-second target, followe
 
 Web Schedule had the most misses (12). Mobile Search had the lowest rate (5.66%), with the same three misses as Mobile Schedule across two more attempts.
 
+## Errors recorded on missed starts
+
+All 56 attempts that missed the 10-second target had a recorded error. The overall split was even, but the most frequent error varied by platform.
+
+| Platform | Timeout | Playback error | Total misses |
+| --- | ---: | ---: | ---: |
+| Connected TV | 16 | 4 | 20 |
+| Web | 8 | 16 | 24 |
+| Mobile | 4 | 8 | 12 |
+| **Total** | **28** | **28** | **56** |
+
+Connected TV timeouts and Web playback errors each accounted for 16 of 56 misses (28.57%). On Connected TV, 80% of misses were timeouts. On Web, 66.67% were playback errors.
+
+Start by testing timeouts across all three Connected TV entry points, then try to reproduce Web playback errors. The error labels alone cannot establish why playback missed the target or which entry point had the most timeouts.
+
 ## Reproduce the analysis in SQLite
 
 1. Download the [simulated CSV](01-data/Practice_Stream_Starts.csv).
@@ -71,10 +86,11 @@ Web Schedule had the most misses (12). Mobile Search had the lowest rate (5.66%)
 | [05 · Platform performance](02-sql-analysis/05_Platform_Performance.sql) | Compare miss counts and rates within each platform. |
 | [06 · Entry point performance](02-sql-analysis/06_Entry_Point_Performance.sql) | Compare Schedule, Home and Search across all platforms. |
 | [07 · Platform and entry point](02-sql-analysis/07_Platform_Entry_Point_Analysis.sql) | Compare miss rates and counts across all nine combinations. |
+| [08 · Error distribution](02-sql-analysis/08_Error_Distribution.sql) | Calculate each platform and error combination’s share of all 56 misses. |
 
 ## Next question
 
-Which errors appear on missed starts, and do the three Connected TV paths share the same error pattern?
+How often did an attempt that missed the 10-second target lead to a recorded support contact?
 
 ## Project notes
 
