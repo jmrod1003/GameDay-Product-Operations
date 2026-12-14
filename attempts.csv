@@ -1,0 +1,481 @@
+attempt_id,platform,entry_point,started_within_10s,error,contacted_support
+SIM-000,Web,Search,Yes,None,0
+SIM-001,Mobile,Search,Yes,None,0
+SIM-002,Web,Search,No,Timeout,0
+SIM-003,Web,Search,Yes,None,0
+SIM-004,Web,Search,Yes,None,0
+SIM-005,Connected TV,Home,Yes,None,0
+SIM-006,Mobile,Search,Yes,None,0
+SIM-007,Connected TV,Home,Yes,None,0
+SIM-008,Web,Schedule,Yes,None,0
+SIM-009,Web,Search,Yes,None,0
+SIM-010,Web,Schedule,Yes,None,0
+SIM-011,Mobile,Home,Yes,None,0
+SIM-012,Mobile,Search,Yes,None,0
+SIM-013,Mobile,Search,Yes,None,0
+SIM-014,Web,Schedule,Yes,None,0
+SIM-015,Mobile,Search,Yes,None,0
+SIM-016,Web,Home,Yes,None,0
+SIM-017,Connected TV,Search,Yes,None,0
+SIM-018,Mobile,Home,Yes,None,0
+SIM-019,Connected TV,Home,No,Playback error,0
+SIM-020,Mobile,Schedule,Yes,None,0
+SIM-021,Mobile,Search,Yes,None,0
+SIM-022,Connected TV,Search,No,Timeout,1
+SIM-023,Web,Search,Yes,None,0
+SIM-024,Web,Search,Yes,None,0
+SIM-025,Web,Schedule,Yes,None,0
+SIM-026,Web,Home,Yes,None,0
+SIM-027,Web,Home,Yes,None,0
+SIM-028,Web,Search,Yes,None,0
+SIM-029,Connected TV,Home,Yes,None,0
+SIM-030,Connected TV,Home,Yes,None,0
+SIM-031,Web,Home,Yes,None,0
+SIM-032,Connected TV,Schedule,Yes,None,0
+SIM-033,Mobile,Home,Yes,None,0
+SIM-034,Web,Search,Yes,None,0
+SIM-035,Web,Schedule,Yes,None,0
+SIM-036,Mobile,Search,Yes,None,0
+SIM-037,Mobile,Schedule,Yes,None,0
+SIM-038,Web,Search,Yes,None,0
+SIM-039,Mobile,Schedule,Yes,None,0
+SIM-040,Web,Search,Yes,None,0
+SIM-041,Web,Schedule,Yes,None,0
+SIM-042,Connected TV,Schedule,Yes,None,0
+SIM-043,Mobile,Search,Yes,None,0
+SIM-044,Web,Schedule,Yes,None,0
+SIM-045,Web,Schedule,Yes,None,0
+SIM-046,Mobile,Schedule,Yes,None,0
+SIM-047,Mobile,Home,Yes,None,0
+SIM-048,Connected TV,Home,Yes,None,0
+SIM-049,Web,Home,Yes,None,0
+SIM-050,Web,Home,Yes,None,0
+SIM-051,Web,Search,Yes,None,0
+SIM-052,Connected TV,Search,Yes,None,0
+SIM-053,Web,Schedule,Yes,None,0
+SIM-054,Connected TV,Search,Yes,None,0
+SIM-055,Web,Search,Yes,None,0
+SIM-056,Mobile,Home,Yes,None,0
+SIM-057,Web,Schedule,Yes,None,0
+SIM-058,Mobile,Search,Yes,None,0
+SIM-059,Web,Schedule,Yes,None,0
+SIM-060,Web,Schedule,Yes,None,0
+SIM-061,Mobile,Search,Yes,None,0
+SIM-062,Web,Schedule,Yes,None,0
+SIM-063,Web,Schedule,Yes,None,0
+SIM-064,Web,Schedule,Yes,None,0
+SIM-065,Web,Home,Yes,None,0
+SIM-066,Mobile,Home,Yes,None,0
+SIM-067,Web,Search,Yes,None,0
+SIM-068,Connected TV,Search,Yes,None,0
+SIM-069,Web,Home,No,Playback error,0
+SIM-070,Web,Search,Yes,None,0
+SIM-071,Web,Search,Yes,None,0
+SIM-072,Connected TV,Schedule,Yes,None,0
+SIM-073,Mobile,Schedule,Yes,None,0
+SIM-074,Web,Search,Yes,None,0
+SIM-075,Mobile,Schedule,Yes,None,0
+SIM-076,Web,Search,Yes,None,0
+SIM-077,Connected TV,Home,Yes,None,0
+SIM-078,Web,Home,Yes,None,0
+SIM-079,Connected TV,Home,Yes,None,0
+SIM-080,Mobile,Home,Yes,None,0
+SIM-081,Mobile,Schedule,Yes,None,0
+SIM-082,Connected TV,Home,No,Timeout,1
+SIM-083,Connected TV,Search,No,Playback error,0
+SIM-084,Web,Schedule,Yes,None,0
+SIM-085,Connected TV,Schedule,Yes,None,0
+SIM-086,Web,Schedule,Yes,None,0
+SIM-087,Web,Search,Yes,None,0
+SIM-088,Web,Search,Yes,None,0
+SIM-089,Mobile,Search,Yes,None,0
+SIM-090,Mobile,Schedule,Yes,None,0
+SIM-091,Mobile,Schedule,Yes,None,0
+SIM-092,Mobile,Schedule,Yes,None,0
+SIM-093,Web,Search,Yes,None,0
+SIM-094,Web,Home,Yes,None,0
+SIM-095,Mobile,Home,Yes,None,0
+SIM-096,Web,Search,Yes,None,0
+SIM-097,Mobile,Schedule,No,Playback error,0
+SIM-098,Web,Schedule,Yes,None,0
+SIM-099,Mobile,Home,Yes,None,0
+SIM-100,Web,Search,No,Timeout,1
+SIM-101,Mobile,Schedule,Yes,None,0
+SIM-102,Connected TV,Home,Yes,None,0
+SIM-103,Web,Home,Yes,None,0
+SIM-104,Connected TV,Home,No,Timeout,0
+SIM-105,Web,Schedule,No,Timeout,1
+SIM-106,Web,Home,Yes,None,0
+SIM-107,Mobile,Schedule,Yes,None,0
+SIM-108,Web,Schedule,Yes,None,0
+SIM-109,Mobile,Schedule,Yes,None,0
+SIM-110,Web,Schedule,Yes,None,0
+SIM-111,Web,Search,Yes,None,0
+SIM-112,Web,Home,Yes,None,0
+SIM-113,Connected TV,Search,Yes,None,0
+SIM-114,Mobile,Search,Yes,None,0
+SIM-115,Web,Search,Yes,None,0
+SIM-116,Web,Search,Yes,None,0
+SIM-117,Mobile,Home,Yes,None,0
+SIM-118,Mobile,Search,Yes,None,0
+SIM-119,Web,Home,No,Playback error,1
+SIM-120,Web,Home,Yes,None,0
+SIM-121,Web,Search,Yes,None,0
+SIM-122,Mobile,Schedule,Yes,None,0
+SIM-123,Web,Search,Yes,None,0
+SIM-124,Mobile,Home,Yes,None,0
+SIM-125,Web,Search,Yes,None,0
+SIM-126,Mobile,Schedule,Yes,None,0
+SIM-127,Web,Home,No,Timeout,0
+SIM-128,Connected TV,Search,No,Timeout,0
+SIM-129,Mobile,Search,Yes,None,0
+SIM-130,Web,Home,Yes,None,0
+SIM-131,Connected TV,Search,Yes,None,0
+SIM-132,Mobile,Schedule,Yes,None,0
+SIM-133,Mobile,Home,Yes,None,0
+SIM-134,Web,Search,Yes,None,0
+SIM-135,Web,Home,Yes,None,0
+SIM-136,Web,Home,No,Timeout,1
+SIM-137,Mobile,Search,Yes,None,0
+SIM-138,Web,Schedule,Yes,None,0
+SIM-139,Connected TV,Schedule,Yes,None,0
+SIM-140,Mobile,Search,Yes,None,0
+SIM-141,Web,Search,Yes,None,0
+SIM-142,Mobile,Home,No,Playback error,0
+SIM-143,Web,Schedule,No,Playback error,1
+SIM-144,Web,Search,Yes,None,0
+SIM-145,Web,Home,Yes,None,0
+SIM-146,Connected TV,Schedule,No,Timeout,0
+SIM-147,Mobile,Schedule,No,Playback error,1
+SIM-148,Web,Home,Yes,None,0
+SIM-149,Web,Home,Yes,None,0
+SIM-150,Web,Home,Yes,None,0
+SIM-151,Web,Home,Yes,None,0
+SIM-152,Mobile,Schedule,Yes,None,0
+SIM-153,Connected TV,Schedule,Yes,None,0
+SIM-154,Web,Home,Yes,None,0
+SIM-155,Mobile,Search,Yes,None,0
+SIM-156,Web,Home,Yes,None,0
+SIM-157,Connected TV,Search,Yes,None,0
+SIM-158,Web,Home,Yes,None,0
+SIM-159,Web,Search,Yes,None,0
+SIM-160,Mobile,Schedule,Yes,None,0
+SIM-161,Web,Home,Yes,None,0
+SIM-162,Web,Home,Yes,None,0
+SIM-163,Mobile,Schedule,Yes,None,0
+SIM-164,Web,Schedule,Yes,None,0
+SIM-165,Connected TV,Schedule,Yes,None,0
+SIM-166,Web,Search,Yes,None,0
+SIM-167,Mobile,Schedule,Yes,None,0
+SIM-168,Connected TV,Schedule,Yes,None,0
+SIM-169,Mobile,Home,Yes,None,0
+SIM-170,Mobile,Search,Yes,None,0
+SIM-171,Connected TV,Search,Yes,None,0
+SIM-172,Web,Schedule,Yes,None,0
+SIM-173,Web,Search,Yes,None,0
+SIM-174,Web,Search,Yes,None,0
+SIM-175,Web,Search,Yes,None,0
+SIM-176,Web,Schedule,No,Playback error,1
+SIM-177,Web,Search,Yes,None,0
+SIM-178,Mobile,Search,Yes,None,0
+SIM-179,Web,Home,Yes,None,0
+SIM-180,Connected TV,Search,Yes,None,0
+SIM-181,Web,Home,Yes,None,0
+SIM-182,Mobile,Home,Yes,None,0
+SIM-183,Web,Search,Yes,None,0
+SIM-184,Web,Search,Yes,None,0
+SIM-185,Connected TV,Home,Yes,None,0
+SIM-186,Web,Search,No,Playback error,1
+SIM-187,Connected TV,Search,Yes,None,0
+SIM-188,Mobile,Home,No,Timeout,1
+SIM-189,Mobile,Schedule,Yes,None,0
+SIM-190,Connected TV,Schedule,Yes,None,0
+SIM-191,Mobile,Home,Yes,None,0
+SIM-192,Web,Search,Yes,None,0
+SIM-193,Web,Schedule,Yes,None,0
+SIM-194,Web,Schedule,Yes,None,0
+SIM-195,Connected TV,Search,Yes,None,0
+SIM-196,Mobile,Home,Yes,None,0
+SIM-197,Mobile,Schedule,Yes,None,0
+SIM-198,Web,Search,Yes,None,0
+SIM-199,Mobile,Home,Yes,None,0
+SIM-200,Web,Home,Yes,None,0
+SIM-201,Web,Home,Yes,None,0
+SIM-202,Mobile,Home,No,Playback error,0
+SIM-203,Web,Schedule,Yes,None,0
+SIM-204,Connected TV,Schedule,Yes,None,0
+SIM-205,Web,Schedule,Yes,None,0
+SIM-206,Web,Schedule,Yes,None,0
+SIM-207,Mobile,Schedule,Yes,None,0
+SIM-208,Mobile,Home,Yes,None,0
+SIM-209,Mobile,Search,Yes,None,0
+SIM-210,Connected TV,Schedule,Yes,None,0
+SIM-211,Web,Schedule,No,Playback error,1
+SIM-212,Web,Home,Yes,None,0
+SIM-213,Mobile,Search,Yes,None,0
+SIM-214,Connected TV,Home,No,Timeout,0
+SIM-215,Connected TV,Home,Yes,None,0
+SIM-216,Mobile,Search,Yes,None,0
+SIM-217,Mobile,Search,Yes,None,0
+SIM-218,Web,Schedule,Yes,None,0
+SIM-219,Mobile,Search,Yes,None,0
+SIM-220,Web,Search,Yes,None,0
+SIM-221,Connected TV,Search,No,Timeout,0
+SIM-222,Web,Search,Yes,None,0
+SIM-223,Web,Schedule,No,Timeout,0
+SIM-224,Connected TV,Home,No,Timeout,0
+SIM-225,Web,Schedule,Yes,None,0
+SIM-226,Mobile,Search,Yes,None,0
+SIM-227,Mobile,Search,Yes,None,0
+SIM-228,Web,Schedule,Yes,None,0
+SIM-229,Mobile,Home,Yes,None,0
+SIM-230,Mobile,Schedule,Yes,None,0
+SIM-231,Web,Search,Yes,None,0
+SIM-232,Web,Home,Yes,None,0
+SIM-233,Mobile,Schedule,Yes,None,0
+SIM-234,Connected TV,Schedule,No,Timeout,0
+SIM-235,Mobile,Home,Yes,None,0
+SIM-236,Mobile,Schedule,Yes,None,0
+SIM-237,Mobile,Search,Yes,None,0
+SIM-238,Mobile,Home,Yes,None,0
+SIM-239,Web,Search,Yes,None,0
+SIM-240,Mobile,Search,Yes,None,0
+SIM-241,Web,Home,Yes,None,0
+SIM-242,Mobile,Home,Yes,None,0
+SIM-243,Web,Schedule,Yes,None,0
+SIM-244,Connected TV,Search,Yes,None,0
+SIM-245,Web,Home,Yes,None,0
+SIM-246,Web,Home,Yes,None,0
+SIM-247,Web,Home,Yes,None,0
+SIM-248,Web,Search,Yes,None,0
+SIM-249,Connected TV,Schedule,Yes,None,0
+SIM-250,Web,Schedule,No,Playback error,1
+SIM-251,Web,Search,Yes,None,0
+SIM-252,Connected TV,Search,Yes,None,0
+SIM-253,Web,Home,Yes,None,0
+SIM-254,Mobile,Search,Yes,None,0
+SIM-255,Mobile,Home,Yes,None,0
+SIM-256,Mobile,Search,Yes,None,0
+SIM-257,Web,Search,Yes,None,0
+SIM-258,Web,Schedule,Yes,None,0
+SIM-259,Web,Home,Yes,None,0
+SIM-260,Connected TV,Home,Yes,None,0
+SIM-261,Mobile,Home,No,Playback error,0
+SIM-262,Web,Home,Yes,None,0
+SIM-263,Web,Home,Yes,None,0
+SIM-264,Connected TV,Home,Yes,None,0
+SIM-265,Mobile,Home,No,Timeout,0
+SIM-266,Web,Schedule,Yes,None,0
+SIM-267,Connected TV,Home,Yes,None,0
+SIM-268,Mobile,Schedule,Yes,None,0
+SIM-269,Mobile,Schedule,Yes,None,0
+SIM-270,Web,Home,Yes,None,0
+SIM-271,Connected TV,Schedule,Yes,None,0
+SIM-272,Mobile,Search,Yes,None,0
+SIM-273,Mobile,Search,Yes,None,0
+SIM-274,Mobile,Home,Yes,None,0
+SIM-275,Mobile,Home,Yes,None,0
+SIM-276,Mobile,Schedule,Yes,None,0
+SIM-277,Connected TV,Home,No,Timeout,1
+SIM-278,Mobile,Home,No,Playback error,0
+SIM-279,Connected TV,Search,Yes,None,0
+SIM-280,Web,Search,Yes,None,0
+SIM-281,Mobile,Home,Yes,None,0
+SIM-282,Connected TV,Home,Yes,None,0
+SIM-283,Web,Schedule,Yes,None,0
+SIM-284,Mobile,Search,Yes,None,0
+SIM-285,Web,Search,Yes,None,0
+SIM-286,Web,Search,Yes,None,0
+SIM-287,Mobile,Search,Yes,None,0
+SIM-288,Mobile,Home,Yes,None,0
+SIM-289,Web,Search,Yes,None,0
+SIM-290,Mobile,Search,Yes,None,0
+SIM-291,Web,Home,Yes,None,0
+SIM-292,Mobile,Home,Yes,None,0
+SIM-293,Mobile,Home,Yes,None,0
+SIM-294,Connected TV,Search,Yes,None,0
+SIM-295,Web,Schedule,Yes,None,0
+SIM-296,Web,Schedule,Yes,None,0
+SIM-297,Mobile,Search,Yes,None,0
+SIM-298,Web,Home,Yes,None,0
+SIM-299,Web,Home,Yes,None,0
+SIM-300,Web,Search,Yes,None,0
+SIM-301,Web,Home,Yes,None,0
+SIM-302,Web,Search,No,Playback error,1
+SIM-303,Mobile,Home,Yes,None,0
+SIM-304,Mobile,Search,Yes,None,0
+SIM-305,Connected TV,Search,No,Timeout,1
+SIM-306,Web,Schedule,No,Playback error,0
+SIM-307,Web,Home,Yes,None,0
+SIM-308,Connected TV,Home,Yes,None,0
+SIM-309,Web,Schedule,Yes,None,0
+SIM-310,Mobile,Schedule,Yes,None,0
+SIM-311,Connected TV,Schedule,Yes,None,0
+SIM-312,Mobile,Search,Yes,None,0
+SIM-313,Web,Search,Yes,None,0
+SIM-314,Mobile,Home,Yes,None,0
+SIM-315,Connected TV,Search,No,Timeout,1
+SIM-316,Mobile,Home,Yes,None,0
+SIM-317,Web,Home,Yes,None,0
+SIM-318,Mobile,Home,Yes,None,0
+SIM-319,Web,Search,Yes,None,0
+SIM-320,Web,Schedule,Yes,None,0
+SIM-321,Web,Schedule,Yes,None,0
+SIM-322,Web,Schedule,No,Playback error,0
+SIM-323,Connected TV,Search,Yes,None,0
+SIM-324,Web,Home,Yes,None,0
+SIM-325,Web,Search,Yes,None,0
+SIM-326,Mobile,Schedule,Yes,None,0
+SIM-327,Web,Home,Yes,None,0
+SIM-328,Web,Search,Yes,None,0
+SIM-329,Web,Home,Yes,None,0
+SIM-330,Web,Home,Yes,None,0
+SIM-331,Connected TV,Schedule,Yes,None,0
+SIM-332,Connected TV,Home,Yes,None,0
+SIM-333,Web,Schedule,Yes,None,0
+SIM-334,Mobile,Home,Yes,None,0
+SIM-335,Mobile,Schedule,Yes,None,0
+SIM-336,Connected TV,Home,Yes,None,0
+SIM-337,Web,Schedule,Yes,None,0
+SIM-338,Web,Search,Yes,None,0
+SIM-339,Mobile,Home,Yes,None,0
+SIM-340,Connected TV,Schedule,Yes,None,0
+SIM-341,Web,Schedule,Yes,None,0
+SIM-342,Mobile,Search,Yes,None,0
+SIM-343,Web,Schedule,Yes,None,0
+SIM-344,Mobile,Schedule,Yes,None,0
+SIM-345,Connected TV,Schedule,Yes,None,0
+SIM-346,Mobile,Schedule,Yes,None,0
+SIM-347,Connected TV,Search,Yes,None,0
+SIM-348,Web,Home,Yes,None,0
+SIM-349,Mobile,Search,Yes,None,0
+SIM-350,Web,Home,Yes,None,0
+SIM-351,Web,Home,Yes,None,0
+SIM-352,Web,Search,Yes,None,0
+SIM-353,Mobile,Schedule,Yes,None,0
+SIM-354,Mobile,Schedule,Yes,None,0
+SIM-355,Mobile,Home,Yes,None,0
+SIM-356,Web,Schedule,No,Playback error,0
+SIM-357,Web,Home,Yes,None,0
+SIM-358,Web,Search,Yes,None,0
+SIM-359,Web,Home,Yes,None,0
+SIM-360,Connected TV,Home,Yes,None,0
+SIM-361,Web,Home,Yes,None,0
+SIM-362,Web,Schedule,No,Timeout,0
+SIM-363,Web,Home,Yes,None,0
+SIM-364,Mobile,Schedule,Yes,None,0
+SIM-365,Web,Home,No,Playback error,0
+SIM-366,Mobile,Search,Yes,None,0
+SIM-367,Web,Search,Yes,None,0
+SIM-368,Web,Schedule,Yes,None,0
+SIM-369,Web,Schedule,Yes,None,0
+SIM-370,Web,Schedule,Yes,None,0
+SIM-371,Web,Search,Yes,None,0
+SIM-372,Connected TV,Schedule,No,Timeout,0
+SIM-373,Connected TV,Schedule,No,Playback error,1
+SIM-374,Mobile,Home,Yes,None,0
+SIM-375,Connected TV,Search,Yes,None,0
+SIM-376,Web,Search,Yes,None,0
+SIM-377,Mobile,Schedule,No,Timeout,1
+SIM-378,Mobile,Home,Yes,None,0
+SIM-379,Web,Schedule,Yes,None,0
+SIM-380,Connected TV,Home,Yes,None,0
+SIM-381,Web,Schedule,Yes,None,0
+SIM-382,Mobile,Home,Yes,None,0
+SIM-383,Mobile,Schedule,Yes,None,0
+SIM-384,Web,Home,Yes,None,0
+SIM-385,Mobile,Home,Yes,None,0
+SIM-386,Connected TV,Home,No,Playback error,0
+SIM-387,Web,Schedule,Yes,None,0
+SIM-388,Mobile,Schedule,Yes,None,0
+SIM-389,Web,Schedule,Yes,None,0
+SIM-390,Connected TV,Search,Yes,None,0
+SIM-391,Web,Search,Yes,None,0
+SIM-392,Web,Search,No,Timeout,0
+SIM-393,Web,Search,No,Playback error,0
+SIM-394,Mobile,Schedule,Yes,None,0
+SIM-395,Mobile,Search,Yes,None,0
+SIM-396,Mobile,Schedule,Yes,None,0
+SIM-397,Mobile,Search,Yes,None,0
+SIM-398,Mobile,Search,Yes,None,0
+SIM-399,Web,Search,Yes,None,0
+SIM-400,Web,Search,Yes,None,0
+SIM-401,Mobile,Home,Yes,None,0
+SIM-402,Web,Search,Yes,None,0
+SIM-403,Web,Schedule,No,Playback error,1
+SIM-404,Web,Search,Yes,None,0
+SIM-405,Web,Home,Yes,None,0
+SIM-406,Web,Schedule,Yes,None,0
+SIM-407,Web,Home,Yes,None,0
+SIM-408,Mobile,Home,Yes,None,0
+SIM-409,Web,Schedule,Yes,None,0
+SIM-410,Web,Home,Yes,None,0
+SIM-411,Web,Home,Yes,None,0
+SIM-412,Connected TV,Search,Yes,None,0
+SIM-413,Mobile,Search,Yes,None,0
+SIM-414,Web,Search,Yes,None,0
+SIM-415,Mobile,Home,Yes,None,0
+SIM-416,Web,Search,Yes,None,0
+SIM-417,Web,Schedule,Yes,None,0
+SIM-418,Mobile,Home,Yes,None,0
+SIM-419,Connected TV,Schedule,Yes,None,0
+SIM-420,Web,Schedule,Yes,None,0
+SIM-421,Web,Schedule,Yes,None,0
+SIM-422,Web,Schedule,Yes,None,0
+SIM-423,Web,Search,Yes,None,0
+SIM-424,Web,Home,Yes,None,0
+SIM-425,Web,Search,Yes,None,0
+SIM-426,Web,Search,Yes,None,0
+SIM-427,Mobile,Home,Yes,None,0
+SIM-428,Connected TV,Home,No,Timeout,0
+SIM-429,Connected TV,Search,Yes,None,0
+SIM-430,Web,Schedule,Yes,None,0
+SIM-431,Web,Schedule,Yes,None,0
+SIM-432,Web,Home,Yes,None,0
+SIM-433,Web,Home,Yes,None,0
+SIM-434,Web,Search,Yes,None,0
+SIM-435,Web,Search,Yes,None,0
+SIM-436,Mobile,Search,No,Playback error,1
+SIM-437,Web,Schedule,Yes,None,0
+SIM-438,Mobile,Search,Yes,None,0
+SIM-439,Mobile,Search,Yes,None,0
+SIM-440,Connected TV,Search,Yes,None,0
+SIM-441,Mobile,Schedule,Yes,None,0
+SIM-442,Web,Schedule,Yes,None,0
+SIM-443,Web,Home,Yes,None,0
+SIM-444,Mobile,Home,Yes,None,0
+SIM-445,Web,Home,Yes,None,0
+SIM-446,Mobile,Schedule,Yes,None,0
+SIM-447,Web,Schedule,Yes,None,0
+SIM-448,Web,Search,No,Playback error,0
+SIM-449,Mobile,Home,Yes,None,0
+SIM-450,Mobile,Schedule,Yes,None,0
+SIM-451,Mobile,Schedule,Yes,None,0
+SIM-452,Web,Home,Yes,None,0
+SIM-453,Web,Schedule,No,Playback error,0
+SIM-454,Web,Schedule,Yes,None,0
+SIM-455,Mobile,Schedule,Yes,None,0
+SIM-456,Mobile,Search,No,Timeout,0
+SIM-457,Web,Home,Yes,None,0
+SIM-458,Web,Schedule,Yes,None,0
+SIM-459,Mobile,Home,Yes,None,0
+SIM-460,Web,Schedule,Yes,None,0
+SIM-461,Connected TV,Schedule,No,Timeout,0
+SIM-462,Web,Home,Yes,None,0
+SIM-463,Mobile,Home,Yes,None,0
+SIM-464,Web,Schedule,Yes,None,0
+SIM-465,Mobile,Search,No,Playback error,0
+SIM-466,Mobile,Home,Yes,None,0
+SIM-467,Web,Schedule,Yes,None,0
+SIM-468,Connected TV,Search,No,Timeout,1
+SIM-469,Mobile,Search,Yes,None,0
+SIM-470,Web,Search,Yes,None,0
+SIM-471,Web,Search,Yes,None,0
+SIM-472,Mobile,Schedule,Yes,None,0
+SIM-473,Mobile,Schedule,Yes,None,0
+SIM-474,Mobile,Search,Yes,None,0
+SIM-475,Mobile,Search,Yes,None,0
+SIM-476,Connected TV,Schedule,Yes,None,0
+SIM-477,Web,Home,Yes,None,0
+SIM-478,Web,Search,Yes,None,0
+SIM-479,Web,Schedule,Yes,None,0

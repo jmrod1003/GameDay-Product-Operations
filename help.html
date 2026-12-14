@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Troubleshooting · GameDay</title>
+<meta name="theme-color" content="#081311">
+<meta name="description" content="A football streaming support demo and an interactive study of 480 simulated stream starts by Jason Rodriguez.">
+<link rel="icon" href="mark.svg"><link rel="preload" as="font" href="DM.ttf" type="font/ttf" crossorigin><link rel="stylesheet" href="style.css">
+<script defer src="common.js"></script><script defer src="help.js"></script>
+</head><body data-page="help">
+<a class="skip" href="#main">Skip to content</a><header></header><main id="main">
+<section class="mast"><div class="wrap"><div class="eyebrow"><i></i>Fan support</div><h1>Troubleshooting</h1><p>Choose the symptom and device that match your stream.</p></div></section>
+<div class="wrap help-grid"><aside>
+<fieldset><legend>What happened?</legend><div class="choice" id="symptoms"></div></fieldset>
+<fieldset><legend>Where are you watching?</legend><div class="choice" id="devices"></div></fieldset>
+</aside>
+<div>
+<section class="guide" aria-labelledby="guide-name"><div id="guide" aria-live="polite"></div>
+<div class="progress"><span id="count"></span><progress max="3" value="0" aria-label="Steps tried"></progress></div>
+<div id="steps"></div>
+<div class="actions"><button class="dark" id="solved">It’s working</button><a class="secondary" href="#report">Still need help?</a></div>
+<div id="done" hidden role="status">You’re ready to watch. <a href="index.html">Return to fan support</a></div></section>
+<section id="report" tabindex="-1"><h2>Contact your streaming provider</h2>
+<p>Open Help in the app you use to watch the game. Paste this summary into its support chat or contact form. Add the game, local time, and any error code there. Leave out passwords and payment details.</p>
+<div id="message"></div>
+<div class="actions"><button id="copy" class="dark"><span data-icon="copy"></span>Copy summary</button><span id="notice" role="status"></span></div>
+<p class="small">GameDay does not send or save reports. Copying the summary puts it on your clipboard.</p>
+<div class="handoff" id="demo"><div class="eyebrow"><i></i>Portfolio demo</div>
+<h3>What happens after you report it?</h3>
+<p>Step into the support team’s role. Try a sample ticket based on the issue, device, and steps above. No ticket will be filed.</p>
+<div class="actions"><button id="preview" aria-controls="ticket" aria-expanded="false" class="dark">Preview demo ticket</button></div>
+<div id="ticket" hidden tabindex="-1">
+<div class="ticket-header"><strong id="ticket-name"></strong><span>Demo · Fan support</span></div>
+<p id="ticket-steps"></p>
+<p id="investigation"></p>
+<fieldset><legend id="test-question"></legend><div class="choice" id="test-results"></div></fieldset>
+<div id="disposition" aria-live="polite"></div>
+</div></div></section>
+</div></div>
+</main><footer></footer></body></html>

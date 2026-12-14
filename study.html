@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Streaming analytics · GameDay</title>
+<meta name="theme-color" content="#081311">
+<meta name="description" content="A football streaming support demo and an interactive study of 480 simulated stream starts by Jason Rodriguez.">
+<link rel="icon" href="mark.svg"><link rel="preload" as="font" href="DM.ttf" type="font/ttf" crossorigin><link rel="stylesheet" href="style.css">
+<script defer src="common.js"></script><script defer src="study.js"></script>
+</head><body data-page="study">
+<a class="skip" href="#main">Skip to content</a><header></header><main id="main">
+<section class="mast study"><div class="wrap"><div class="eyebrow"><i></i>Product operations case study</div><h1>Where streams stall</h1><p>By Jason Rodriguez &nbsp;·&nbsp; 480 simulated football stream attempts</p></div></section>
+<div class="wrap studybody">
+<div class="intro"><h2>What should the team investigate first?</h2><p>Web recorded the most missed starts. Connected TV had the highest miss rate. I used both measures to decide which playback paths to test and what help to offer fans.</p></div>
+<section class="dash"><div class="toolbar"><h2>Stream performance</h2><button id="reset">Reset filters</button></div>
+<div class="selects"><label>Platform<select id="platform"><option value="">All platforms</option><option>Connected TV</option><option>Web</option><option>Mobile</option></select></label>
+<label>Entry point<select id="entry"><option value="">All entry points</option><option>Home</option><option>Search</option><option>Schedule</option></select></label>
+<div class="switch"><button data-view="rate" aria-pressed="true">Rate</button><button data-view="count" aria-pressed="false">Count</button></div></div>
+<div id="results" aria-live="polite">Loading simulated attempts…</div>
+<p class="small">Each row is one attempt. A miss means playback did not begin within the 10-second practice target. The data can’t tell us whether playback eventually started.</p></section>
+<section class="findings"><h2>From analysis to action</h2>
+<article><h3>Test Connected TV across all three paths</h3><p>Timeouts made up 16 of 20 misses on TV. Home and Search each recorded six timeouts. With just 27 and 29 attempts respectively, one outcome could reverse their ranking. Test them together and use Schedule for comparison. Hold the device, network and stream constant.</p></article>
+<article><h3>Reproduce Web playback errors from Schedule</h3><p>Schedule accounted for 9 of 16 Web playback errors. Starting the same game from Home and Search can help identify whether the selected event or the player is responsible.</p></article>
+<article><h3>Look beyond support contacts</h3><p>34 of 56 misses had no recorded support contact. A weekly playback review could catch issues that a support queue alone would miss. The dashboard uses the original 480 simulated attempts. Activity in the fan guide never changes these results.</p></article>
+<article><h3>Walk through a support ticket</h3><p>A fan’s report gives the support team a starting point. In the <a href="help.html?issue=start&amp;device=tv#demo">Connected TV demo</a>, compare two ways to open the same game. Choose a test result to see what to tell the fan, which team should investigate, and how to verify a fix.</p></article>
+</section>
+<section class="revision"><h2>Making the first fix easier to find</h2>
+<p>At phone width, the device and symptom choices wrapped onto four rows. Switching to two rows of equal-width buttons brought the first complete instruction into view. Both previews use the same 390 × 844 browser viewport.</p>
+<div class="pair">
+<figure><figcaption>Before <span>Four rows of controls</span></figcaption><a href="review/before.jpg"><img loading="lazy" src="review/before.jpg" width="375" height="812" alt="Original phone layout with the first troubleshooting step partly below the fold"></a></figure>
+<figure><figcaption>After <span>Two rows of controls</span></figcaption><a href="review/after.jpg"><img loading="lazy" src="review/after.jpg" width="375" height="812" alt="Revised phone layout with the complete first step in view"></a></figure>
+</div>
+<p class="small">Browser layout check only. The effect on real users would need a separate usability test.</p></section>
+<section class="methods"><h2>Methods and project files</h2>
+<p>This independent project uses simulated data. The findings inform a test plan. No real streaming service was tested, and no performance improvement is claimed.</p>
+<details><summary>SQL and Excel checks</summary><p>I checked the row count in SQLite, grouped results by platform and entry point, then reconciled the totals in Excel. This dashboard calculates the same metrics directly from the CSV. Percentages use pooled counts so high-traffic paths receive their proper weight.</p>
+<pre><code>SELECT platform, COUNT(*) AS attempts,
+       SUM(started_within_10s = 'No') AS misses,
+       ROUND(100.0 * AVG(started_within_10s = 'No'), 2)
+         AS miss_rate
+FROM stream_starts
+GROUP BY platform
+ORDER BY miss_rate DESC;</code></pre></details>
+<details><summary>Jira and Confluence workflow</summary><p>I organized the investigations in Jira and documented how to triage slow starts in Confluence. Each investigation includes the observed data, a proposed test and acceptance criteria. The following example summarizes the workflow without requiring workspace access.</p>
+<h3>Connected TV investigation</h3><p>Record the device, entry point, app version, time to first frame and error. Compare timeout count divided by all TV attempts with the 20% baseline. Confirm that on-time starts do not decline and that other playback errors do not increase. Escalate recurring failures with steps to reproduce them.</p></details>
+<div class="actions"><a class="dark" href="https://github.com/jmrod1003/GameDay-Product-Operations"><span data-icon="code"></span>View SQL on GitHub</a><a class="secondary" download href="attempts.csv"><span data-icon="download"></span>CSV data</a></div></section>
+</div></main><footer></footer></body></html>
+
